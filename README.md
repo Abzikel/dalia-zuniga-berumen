@@ -21,6 +21,7 @@ All activities are built as static web pages and published via GitHub Pages unde
 | **Mapa Conceptual - Tipos de Aprendizaje** | Interactive concept map covering types of learning | [`activities/mapa-conceptual-tipos-de-aprendizaje/`](activities/mapa-conceptual-tipos-de-aprendizaje/index.html) |
 | **Plagio y Atribucion** | Academic AI module with interactive tabs and downloadable course syllabus (`.docx`) | [`activities/plagio-y-atribucion/`](activities/plagio-y-atribucion/index.html) |
 | **Presentacion AR** | WebAR experience (*5 momentos del Espanol*) built with A-Frame and MindAR image tracking | [`activities/presentacion-ar/`](activities/presentacion-ar/index.html) |
+| **Proyecto Integrador - Diseno Instruccional** | Interactive 115-page digital flipbook with thematic index, full-text search, infographics, and PDF download | [`activities/proyecto-integrador-diseno-instruccional/`](activities/proyecto-integrador-diseno-instruccional/index.html) |
 | **El Tribunal de la IA** | Interactive AI ethics and critical thinking activity | [`activities/tribunal-de-la-ia/`](activities/tribunal-de-la-ia/index.html) |
 
 ## Repository Structure
@@ -55,6 +56,15 @@ dalia-zuniga-berumen/
 │   │   │   │   └── presentation.pdf
 │   │   │   ├── videos/
 │   │   │   └── targets.mind
+│   │   ├── index.html
+│   │   └── style.css
+│   ├── proyecto-integrador-diseno-instruccional/
+│   │   ├── assets/
+│   │   │   ├── documents/
+│   │   │   │   └── proyecto-integrador.pdf
+│   │   │   └── images/
+│   │   ├── app.js
+│   │   ├── book-data.js
 │   │   ├── index.html
 │   │   └── style.css
 │   └── tribunal-de-la-ia/
